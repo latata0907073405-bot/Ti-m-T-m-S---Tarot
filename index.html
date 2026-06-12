@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarot Đại Phú</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f0c29;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(
+        rgba(15,12,41,.8),
+        rgba(36,36,62,.8)
+    ),
+    url('https://images.unsplash.com/photo-1518562180175-34a163b1a9a6?auto=format&fit=crop&w=1200&q=80');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:14px 30px;
+    background:#9b59b6;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#b97adb;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#d7b3ff;
+}
+
+.about{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1d1836;
+    padding:25px;
+    border-radius:15px;
+}
+
+.card h3{
+    color:#d7b3ff;
+    margin-bottom:15px;
+}
+
+.pricing table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.pricing th,
+.pricing td{
+    border:1px solid #444;
+    padding:15px;
+    text-align:center;
+}
+
+.pricing th{
+    background:#291f4f;
+}
+
+.testimonials{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.review{
+    background:#1d1836;
+    padding:20px;
+    border-radius:15px;
+}
+
+.blog ul{
+    max-width:600px;
+    margin:auto;
+}
+
+.blog li{
+    margin:15px 0;
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#090712;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>🔮 Tarot Đại Phú</h1>
+        <p>
+            Khám phá những thông điệp dành riêng cho bạn về
+            tình yêu, sự nghiệp và hành trình phát triển bản thân.
+        </p>
+
+        <a href="#contact" class="btn">
+            Đặt lịch xem bài
+        </a>
+    </div>
+</header>
+
+<section>
+    <h2>Về Mình</h2>
+
+    <div class="about">
+        <p>
+            Xin chào, mình là Đại Phú.
+            Mình cung cấp dịch vụ Tarot với mong muốn giúp khách hàng
+            có thêm góc nhìn rõ ràng hơn về các lựa chọn trong cuộc sống.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Dịch Vụ</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>💖 Tarot Tình Yêu</h3>
+            <p>
+                Khám phá cảm xúc, mối quan hệ và định hướng tình cảm.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💼 Tarot Sự Nghiệp</h3>
+            <p>
+                Tìm hiểu cơ hội nghề nghiệp và định hướng phát triển.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌙 Tarot Tổng Quan</h3>
+            <p>
+                Nhìn nhận toàn cảnh các lĩnh vực đang ảnh hưởng tới bạn.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="pricing">
+    <h2>Bảng Giá</h2>
+
+    <table>
+        <tr>
+            <th>Dịch vụ</th>
+            <th>Giá</th>
+        </tr>
+
+        <tr>
+            <td>1 Câu Hỏi</td>
+            <td>99.000đ</td>
+        </tr>
+
+        <tr>
+            <td>3 Câu Hỏi</td>
+            <td>199.000đ</td>
+        </tr>
+
+        <tr>
+            <td>Trải Bài Chuyên Sâu</td>
+            <td>299.000đ</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Khách Hàng Nói Gì?</h2>
+
+    <div class="testimonials">
+
+        <div class="review">
+            ⭐⭐⭐⭐⭐ <br><br>
+            Reader rất tận tâm và phân tích cực kỳ chi tiết.
+        </div>
+
+        <div class="review">
+            ⭐⭐⭐⭐⭐ <br><br>
+            Trải bài giúp mình nhìn nhận vấn đề rõ ràng hơn.
+        </div>
+
+    </div>
+</section>
+
+<section class="blog">
+    <h2>Blog Tarot</h2>
+
+    <ul>
+        <li>Ý nghĩa lá The Star trong tình yêu</li>
+        <li>Tarot có dự đoán tương lai không?</li>
+        <li>5 cách đặt câu hỏi Tarot hiệu quả</li>
+        <li>Khi nào nên xem Tarot?</li>
+    </ul>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Liên Hệ</h2>
+
+    <p>📧 latata0907073405@gmail.com</p>
+    <p>📷 Instagram: @healingwithme_05</p>
+
+    <br>
+
+    <a href="#" class="btn">
+        Nhắn Tin Ngay
+    </a>
+</section>
+
+<footer>
+    © 2026 Tiệm Tâm Sự. All Rights Reserved.
+</footer>
+
+</body>
+</html>
